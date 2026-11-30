@@ -2,6 +2,101 @@
   "articles": [
     {
       "category": "Salud",
+      "icon": "❤️",
+      "type": "Investigación",
+      "title": "Descifrando el puzle de la salud cardiometabólica: ¿Qué conecta nuestros hábitos con el corazón?",
+      "teaser": "¿Sabías que la edad, la tensión arterial y otros factores se conectan de forma diferente en hombres y mujeres para afectar a la salud del corazón?",
+      "question": "Te has preguntado alguna vez por qué el estilo de vida y la salud de nuestro cuerpo están tan estrechamente conectados a medida que cumplimos años?",
+      "study": "Un grupo de científicos investigó cómo se relacionan los factores del estilo de vida, la grasa corporal (adiposidad), los indicadores clínicos y la multirresistencia cardiometabólica (la aparición conjunta de problemas como diabetes, cardiopatía coronaria y ictus), analizando si existen diferencias entre hombres y mujeres.",
+      "method": "Para averiguarlo, analizaron los datos de salud de 76.128 adultos en la Cohorte de Gestión de la Salud de Pekín. Utilizaron un modelo matemático avanzado llamado redes bayesianas para ver qué factores están conectados directamente con estas enfermedades y compararon los resultados con otros modelos de inteligencia artificial.",
+      "results": "Descubrieron que la edad y la hipertensión están conectadas directamente con los problemas cardiometabólicos en ambos sexos. Sin embargo, los niveles altos de triglicéridos solo mostraron una conexión directa en los hombres. Además, la red en los hombres incluyó 15 nodos y en las mujeres 13.",
+      "explained": "En ciencia, entender cómo se relacionan los factores de riesgo nos ayuda a ver que nuestro cuerpo funciona como un sistema conectado. El estudio utilizó redes bayesianas para dibujar mapas de probabilidad. Aunque el modelo funcionó bien para calcular riesgos, los autores recuerdan que, al ser un estudio transversal, solo muestra asociaciones y no causa-efecto directa.",
+      "limits": "El diseño del estudio es transversal, lo que significa que solo toma una 'fotografía' en un momento dado; por tanto, las relaciones encontradas son asociaciones y necesitan ser confirmadas con estudios a largo plazo (longitudinales).",
+      "takeaway": "Los factores que afectan a nuestra salud cardiometabólica, como la edad y la hipertensión, están conectados con nuestro estilo de vida y biología, mostrando algunas diferencias clave entre hombres y mujeres.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué enfermedades componen principalmente la multirresistencia cardiometabólica en este estudio?",
+          "options": [
+            "Diabetes, cardiopatía coronaria e ictus",
+            "Asma, alergia y gripe",
+            "Obesidad, miopía y dolor de espalda",
+            "Anemia, fracturas y caries"
+          ],
+          "correct": 0,
+          "explanation": "El estudio define la multirresistencia cardiometabólica (CMM) como la aparición de al menos 2 de estas 3 condiciones: diabetes, cardiopatía coronaria e ictus."
+        },
+        {
+          "question": "¿Qué factores estaban conectados directamente con la multirresistencia cardiometabólica en ambos sexos?",
+          "options": [
+            "El consumo de azúcar y el peso",
+            "La edad y la hipertensión",
+            "La altura y las horas de sueño",
+            "El colesterol y el tipo de calzado"
+          ],
+          "correct": 1,
+          "explanation": "El texto señala que la edad y la hipertensión se conectaron directamente con CMM tanto en hombres como en mujeres."
+        },
+        {
+          "question": "¿Qué factor mostró una conexión directa con la CMM únicamente en los hombres?",
+          "options": [
+            "La hipertensión",
+            "La edad",
+            "Los niveles altos de triglicéridos",
+            "El índice de redondez corporal (BRI)"
+          ],
+          "correct": 2,
+          "explanation": "El resumen indica que una conexión directa entre los niveles altos de triglicéridos y la CMM se observó solo en los hombres."
+        },
+        {
+          "question": "A partir del diseño del estudio, ¿qué tipo de relación se puede afirmar entre los factores analizados?",
+          "options": [
+            "Una relación de causa y efecto demostrada",
+            "Una asociación que requiere confirmación longitudinal",
+            "Una relación puramente genética sin influencia del estilo de vida",
+            "Una relación temporal de 10 años"
+          ],
+          "correct": 1,
+          "explanation": "Al ser un estudio transversal, las relaciones son de asociación y requieren confirmación longitudinal."
+        },
+        {
+          "question": "¿Cuántos participantes formaron parte de la muestra analizada?",
+          "options": [
+            "7.612 adultos",
+            "76.128 adultos",
+            "761.280 adultos",
+            "7.612.800 adultos"
+          ],
+          "correct": 1,
+          "explanation": "Se analizaron datos de 76.128 adultos de la Cohorte de Gestión de la Salud de Pekín."
+        }
+      ],
+      "scientific_score": 85,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 25,
+        "methodology": 20,
+        "analysis": 18,
+        "sample_or_sources": 15,
+        "transparency": 7
+      },
+      "study_design": "Estudio transversal con análisis de redes bayesianas",
+      "scientific_reason": "El estudio aborda con gran rigor metodológico y una muestra masiva la multirresistencia cardiometabólica y su relación con el estilo de vida, la adiposidad y factores clínicos, conectando directamente con la salud preventiva relevante para las ciencias del deporte y la educación física.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43107863",
+      "authors": "",
+      "paper_title": "Lifestyle and Clinical Factors Associated With Cardiometabolic Multimorbidity Among Adults in Beijing: Cross-Sectional Bayesian Network Analysis.",
+      "journal": "JMIR medical informatics",
+      "year": "2026",
+      "doi": "10.2196/91167",
+      "pmid": "43107863",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107863/",
+      "source": "PubMed",
+      "published_at": "2026-11-30",
+      "evidence_window_years": 5
+    },
+    {
+      "category": "Salud",
       "icon": "🧠",
       "type": "Investigación",
       "title": "¿Puede el ejercicio y la relajación combatir el agotamiento en el trabajo?",
