@@ -38,7 +38,7 @@
 <div class="sectionhead" style="margin-top:34px"><div><div class="eyebrow">// PROGRESIÓN EXTRA</div><h2>Colección de logros</h2><p>Recompensas adicionales calculadas a partir de tu XP y nivel. No cambian tus puntos ni tus investigaciones.</p></div></div>
 <div class="missionbox" style="margin-bottom:18px"><div class="eyebrow">PRÓXIMA RECOMPENSA</div><h3 id="nextRewardTitle" style="color:var(--lime);margin:8px 0">Siguiente hito</h3><p id="nextRewardText" style="color:var(--muted);margin:0">Sigue acumulando experiencia.</p><div class="progress" style="margin-top:14px"><i id="rewardBar"></i></div><small id="rewardProgress" style="color:var(--muted)">0 XP</small></div>
 <div id="extraRewards" class="articles"></div>
-<div class="sectionhead" style="margin-top:38px"><div><div class="eyebrow">// TIENDA DEL LABORATORIO</div><h2>Consigue tu avatar científico</h2><p>Gana monedas virtuales con tus XP y canjéalas por personajes. No es dinero real y no requiere pagos.</p></div></div>
+<div class="sectionhead" style="margin-top:38px"><div><div class="eyebrow">// TIENDA DEL LABORATORIO</div><h2>Elige entre 20 científicos</h2><p>Desbloquea 20 referentes reales de la investigación en deporte y salud con tus monedas virtuales. No es dinero real ni requiere pagos.</p></div></div>
 <div class="missionbox" style="margin-bottom:18px"><div class="eyebrow">TU SALDO</div><h3 id="coinBalance" style="font-size:34px;color:var(--lime)">0 🪙</h3><p id="coinEarnRate">Cada 10 XP conseguidos generan 1 moneda virtual.</p><div id="avatarSelected" style="color:var(--lime);font-weight:800">Avatar actual</div>
 <div class="missionbox" style="margin-top:14px;background:#0b1410">
 <div class="eyebrow">EDITOR DE AVATAR</div>
@@ -89,12 +89,26 @@ function openArticle(id){const a=ARTICLES.find(x=>x.id===id);if(!a)return;showVi
 function grade(a){const qs=[...document.querySelectorAll('.q')];if(qs.some(q=>q.dataset.selected===undefined)){document.getElementById('quizResult').textContent='Responde a todas las preguntas antes de comprobar.';return}let score=0;qs.forEach((q,i)=>{const item=a.quiz[i],chosen=Number(q.dataset.selected);q.dataset.locked='1';q.querySelectorAll('.answer').forEach((b,j)=>{b.disabled=true;if(j===item.correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong')});const ex=q.querySelector('.explanation');ex.textContent=item.explanation;ex.classList.remove('hidden');if(chosen===item.correct)score++});let first=!state.done.includes(a.id);if(first){state.done.push(a.id);state.xp+=100;saveState()}document.getElementById('quizResult').textContent=`Resultado: ${score}/${qs.length}. ${first?'+100 XP conseguidos.':'Ya habías conseguido la experiencia de esta investigación.'}`;document.getElementById('checkQuiz').disabled=true;document.getElementById('checkQuiz').textContent='DESAFÍO FINALIZADO';}
 const AVATARS=[
 {id:'lab_default',name:'Investigador SPORT LAB',emoji:'🧑‍🔬',price:0,role:'Tu identidad científica personal'},
-{id:'saltin',name:'Bengt Saltin',emoji:'🫁',price:20,role:'Pionero de la fisiología del ejercicio; investigó la respuesta muscular y cardiovascular al esfuerzo'},
-{id:'astrand',name:'Per-Olof Åstrand',emoji:'🫀',price:30,role:'Figura clave de la fisiología del ejercicio y la capacidad aeróbica'},
-{id:'keys',name:'Ancel Keys',emoji:'🥗',price:30,role:'Fisiólogo y nutricionista; investigó alimentación, salud pública y riesgo cardiovascular'},
-{id:'holloszy',name:'John O. Holloszy',emoji:'💪',price:40,role:'Referente en bioquímica del ejercicio y adaptaciones del músculo al entrenamiento'},
-{id:'ortega',name:'Francisco B. Ortega',emoji:'🏃',price:50,role:'Investigador español sobre actividad física, condición física y salud'},
-{id:'scientist_legend',name:'Colección de leyendas',emoji:'🏆',price:100,role:'Insignia especial para coleccionistas de ciencia deportiva'}
+{id:'saltin',name:'Bengt Saltin',emoji:'🫁',price:20,role:'Fisiología del ejercicio, músculo y respuesta cardiovascular'},
+{id:'astrand',name:'Per-Olof Åstrand',emoji:'🫀',price:30,role:'Capacidad aeróbica y fisiología del esfuerzo'},
+{id:'keys',name:'Ancel Keys',emoji:'🥗',price:30,role:'Nutrición, salud pública y riesgo cardiovascular'},
+{id:'holloszy',name:'John O. Holloszy',emoji:'💪',price:40,role:'Bioquímica del ejercicio y adaptaciones musculares'},
+{id:'ortega',name:'Francisco B. Ortega',emoji:'🏃',price:50,role:'Actividad física, condición física y salud'},
+{id:'cooper',name:'Kenneth H. Cooper',emoji:'🏃‍♂️',price:25,role:'Impulsor de la investigación y divulgación del ejercicio aeróbico'},
+{id:'blair',name:'Steven N. Blair',emoji:'❤️',price:55,role:'Actividad física, condición cardiorrespiratoria y salud pública'},
+{id:'bouchard',name:'Claude Bouchard',emoji:'🧬',price:65,role:'Genética, respuesta individual al ejercicio y obesidad'},
+{id:'haskell',name:'William L. Haskell',emoji:'📊',price:45,role:'Investigación epidemiológica y recomendaciones de actividad física'},
+{id:'nieman',name:'David C. Nieman',emoji:'🛡️',price:50,role:'Ejercicio, sistema inmunitario y nutrición deportiva'},
+{id:'burke',name:'Louise Burke',emoji:'🥑',price:65,role:'Nutrición deportiva y estrategias para el rendimiento'},
+{id:'jeukendrup',name:'Asker Jeukendrup',emoji:'⚡',price:60,role:'Metabolismo energético, hidratación y nutrición en resistencia'},
+{id:'noakes',name:'Tim Noakes',emoji:'🏅',price:70,role:'Fisiología del ejercicio y rendimiento de resistencia'},
+{id:'lucia',name:'Alejandro Lucía',emoji:'🚴',price:70,role:'Fisiología del ejercicio y rendimiento en deportistas de élite'},
+{id:'chicharro',name:'José López Chicharro',emoji:'🩺',price:55,role:'Fisiología clínica del ejercicio y respuestas al entrenamiento'},
+{id:'izquierdo',name:'Mikel Izquierdo',emoji:'🏋️',price:70,role:'Entrenamiento de fuerza, envejecimiento y función muscular'},
+{id:'iminlee',name:'I-Min Lee',emoji:'🚶',price:75,role:'Actividad física y prevención de enfermedades crónicas'},
+{id:'caspersen',name:'Carl J. Caspersen',emoji:'📚',price:45,role:'Definición y medición de actividad física, ejercicio y condición física'},
+{id:'booth',name:'Frank W. Booth',emoji:'🔬',price:85,role:'Biología molecular del ejercicio y efectos de la inactividad'},
+{id:'hill',name:'James O. Hill',emoji:'⚖️',price:80,role:'Balance energético, obesidad y prevención desde el estilo de vida'}
 ];
 function earnedCoins(){return Math.floor(state.xp/10)}
 function coinBalance(){return Math.max(0,earnedCoins()-(Number(state.spentCoins)||0))}
