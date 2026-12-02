@@ -1,6 +1,101 @@
 {
   "articles": [
     {
+      "category": "Nutrición",
+      "icon": "🥩",
+      "type": "Investigación",
+      "title": "¿Sirven las proteínas para perder grasa sin perder músculo?",
+      "teaser": "Un nuevo análisis científico investiga qué ocurre con nuestros músculos y nuestra grasa cuando comemos más proteínas mientras hacemos dieta para perder peso.",
+      "question": "¿Alguna vez te has preguntado si al hacer dieta para adelgazar también perdemos fuerza o masa muscular?",
+      "study": "Los científicos querían averiguar cuáles son los efectos de consumir una cantidad más alta de proteínas en la composición corporal (masa libre de grasa y masa grasa) de personas con sobrepeso u obesidad que están siguiendo una dieta para perder peso reduciendo las calorías.",
+      "method": "Para ello, realizaron una revisión sistemática y metaanálisis, buscando ensayos clínicos aleatorizados previos que compararan dietas con un consumo de proteínas normal frente a un consumo más elevado durante la restricción de energía. Analizaron datos de un total de 33 estudios que incluían a 2.135 personas.",
+      "results": "Los resultados mostraron que un mayor consumo de proteínas (una media de 1,25 g por kilo al día frente a los 0,79 g de la dieta normal) ayudó a conservar la masa libre de grasa y promovió una mayor pérdida de masa grasa. Además, se observó que el ejercicio físico ayudaba a potenciar la conservación del músculo al consumir más proteínas, aunque este efecto extra del ejercicio solo fue significativo en adultos menores de 60 años.",
+      "explained": "Cuando una persona reduce las calorías que come para perder peso, el cuerpo no solo quema grasa, sino que a veces también descompone masa muscular para obtener energía. Las proteínas aportan los 'ladrillos' (aminoácidos) necesarios para proteger nuestros músculos. El estudio demuestra que consumir algo más de proteína ayuda a que la pérdida de peso sea principalmente de grasa y no de músculo, y que combinarlo con ejercicio físico mejora aún más este resultado en personas jóvenes.",
+      "limits": "Los autores señalaron que la magnitud del beneficio de las proteínas fue menor que lo que habían indicado estudios anteriores, y que el efecto positivo del ejercicio combinado con la proteína alta no se mostró significativo en adultos mayores de 60 años en los subgrupos analizados.",
+      "takeaway": "Consumir una cantidad adecuada o ligeramente superior de proteínas durante una dieta para perder peso ayuda a proteger la masa muscular y facilita la pérdida de grasa, un efecto que se potencia al hacer ejercicio.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué efecto principal tuvo una dieta más alta en proteínas durante la pérdida de peso?",
+          "options": [
+            "Aumentó la grasa corporal",
+            "Preservó la masa libre de grasa y promovió la pérdida de grasa",
+            "Eliminó por completo la necesidad de hacer ejercicio",
+            "Hizo que los participantes ganaran peso"
+          ],
+          "correct": 1,
+          "explanation": "El estudio demostró que consumir más proteínas ayudó a conservar la masa muscular (masa libre de grasa) y favoreció que se perdiera más grasa corporal."
+        },
+        {
+          "question": "¿Qué cantidad media de proteínas consumía el grupo con ingesta elevada en el estudio?",
+          "options": [
+            "0,20 g·kg⁻¹·d⁻¹",
+            "0,79 g·kg⁻¹·d⁻¹",
+            "1,25 g·kg⁻¹·d⁻¹",
+            "3,00 g·kg⁻¹·d⁻¹"
+          ],
+          "correct": 2,
+          "explanation": "El grupo de mayor ingesta consumía una media de 1,25 g por kilo al día frente a los 0,79 g del grupo normal."
+        },
+        {
+          "question": "¿Qué ayudó a potenciar la conservación de la masa muscular junto con el consumo alto de proteínas?",
+          "options": [
+            "Dormir más de 10 horas",
+            "El ejercicio físico",
+            "No beber agua",
+            "Dejar de estudiar"
+          ],
+          "correct": 1,
+          "explanation": "El análisis exploratorio demostró que el ejercicio físico aumentaba la preservación de la masa libre de grasa cuando se combinaba con una mayor ingesta de proteínas."
+        },
+        {
+          "question": "En qué grupo de edad fue significativo el efecto extra del ejercicio para conservar músculo junto con las proteínas?",
+          "options": [
+            "Solo en adultos mayores de 60 años",
+            "Solo en niños menores de 12 años",
+            "Solo en adultos menores de 60 años",
+            "En todas las edades por igual"
+          ],
+          "correct": 2,
+          "explanation": "El efecto del ejercicio para potenciar la conservación muscular con más proteínas fue significativo en adultos menores de 60 años, pero no en el grupo de 60 o más años."
+        },
+        {
+          "question": "¿Qué tipo de estudio realizaron los investigadores?",
+          "options": [
+            "Una revisión sistemática, metaanálisis y metarregresión",
+            "Un único experimento con 5 personas",
+            "Una encuesta de opinión en redes sociales",
+            "Un partido de fútbol analizado por ordenador"
+          ],
+          "correct": 0,
+          "explanation": "Los autores realizaron una revisión sistemática para identificar ensayos clínicos y aplicaron un metaanálisis y metarregresión para combinar y analizar los datos."
+        }
+      ],
+      "scientific_score": 90,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 28,
+        "methodology": 23,
+        "analysis": 18,
+        "sample_or_sources": 13,
+        "transparency": 8
+      },
+      "study_design": "Revisión sistemática, metaanálisis y metarregresión",
+      "scientific_reason": "El estudio presenta una alta relevancia para la nutrición y la actividad física al analizar un tema clave como la pérdida de peso y la conservación de la masa muscular. Su diseño de metaanálisis de ensayos clínicos aleatorizados es metodológicamente muy sólido, con una muestra amplia (33 estudios y 2135 participantes), análisis estadísticos rigurosos y un reconocimiento transparente de sus limitaciones y la variabilidad de los resultados.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43119536",
+      "authors": "",
+      "paper_title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression.",
+      "journal": "The American journal of clinical nutrition",
+      "year": "2026",
+      "doi": "10.1016/j.ajcnut.2026.101542",
+      "pmid": "43119536",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119536/",
+      "source": "PubMed",
+      "published_at": "2026-12-02",
+      "evidence_window_years": 5
+    },
+    {
       "category": "Salud",
       "icon": "❤️",
       "type": "Investigación",
