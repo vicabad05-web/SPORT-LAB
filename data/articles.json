@@ -1,6 +1,101 @@
 {
   "articles": [
     {
+      "category": "Biomecánica",
+      "icon": "⚡",
+      "type": "Investigación",
+      "title": "¿Funcionan igual todas las formas de entrenar la fuerza en velocistas?",
+      "teaser": "Un estudio científico ha puesto a prueba tres métodos diferentes de entrenamiento con pesas para ver cuál es más efectivo de forma inmediata en velocistas.",
+      "question": "¿Crees que levantar pesas midiendo la velocidad es mejor que hacerlo calculando los porcentajes de tu fuerza máxima?",
+      "study": "Los investigadores querían comparar tres métodos populares para entrenar la sentadilla trasera (back-squat): el entrenamiento basado en porcentajes (PBT), las repeticiones en reserva (RIR) y el entrenamiento basado en la velocidad (VBT). Querían comprobar si existían diferencias inmediatas en la fuerza mecánica y en la capacidad de salto en velocistas de 100 metros.",
+      "method": "Participaron 18 velocistas masculinos entrenados. Cada uno completó tres sesiones de entrenamiento diferentes en orden aleatorio y con al menos 72 horas de descanso entre ellas. Cada sesión consistió en 5 series con un máximo de 5 repeticiones al 80% de su repetición máxima. Se utilizaron plataformas de fuerza para registrar la fuerza y saltos verticales (como el salto con contramovimiento o CMJ) antes y después de los ejercicios.",
+      "results": "Los resultados mostraron que el entrenamiento basado en velocidad (VBT) dio como resultado un menor número de repeticiones completadas y una menor carga de volumen total en comparación con PBT y RIR. Sin embargo, no se encontraron diferencias estadísticamente significativas entre los tres protocolos en cuanto a la fuerza máxima vertical ni en la altura de los saltos medidos inmediatamente después de terminar el ejercicio.",
+      "explained": "En el entrenamiento de fuerza, a menudo nos preguntamos qué método es el mejor. El estudio demuestra que, aunque usar la velocidad (VBT) puede hacer que realices un poco menos de volumen de entrenamiento total en esa sesión concreta, los efectos inmediatos sobre la fuerza y la potencia de salto de los velocistas son muy similares entre los tres métodos probados.",
+      "limits": "El estudio analizó únicamente a velocistas varones entrenados y midió las respuestas de forma inmediata tras la sesión, por lo que no se pueden extraer conclusiones sobre adaptaciones a largo plazo ni extrapolar estos datos a otros deportes o a la población general.",
+      "takeaway": "Diferentes métodos de control de la carga (porcentajes, repeticiones en reserva o velocidad) pueden producir respuestas inmediatas similares en el salto y la fuerza de velocistas, aunque el entrenamiento basado en velocidad puede reducir ligeramente el volumen total de repeticiones.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué tipo de deportistas participaron en el estudio?",
+          "options": [
+            "Jugadores de baloncesto profesionales",
+            "Velocistas masculinos de 100 metros entrenados",
+            "Atletas de resistencia y maratonianos",
+            "Personas sedentarias que empezaban a hacer ejercicio"
+          ],
+          "correct": 1,
+          "explanation": "El estudio se realizó con dieciocho velocistas masculinos de 100 metros entrenados."
+        },
+        {
+          "question": "¿Qué ejercicio principal se utilizó en los protocolos de entrenamiento?",
+          "options": [
+            "Press de banca",
+            "Sentadilla trasera (back-squat)",
+            "Dominadas",
+            "Peso muerto"
+          ],
+          "correct": 1,
+          "explanation": "Los participantes realizaron el ejercicio de sentadilla trasera (back-squat) en las tres condiciones."
+        },
+        {
+          "question": "¿Qué diferencia principal se encontró con el entrenamiento basado en velocidad (VBT)?",
+          "options": [
+            "Dio lugar a más repeticiones y mayor volumen",
+            "Mejoró el salto un 50%",
+            "Resultó en menos repeticiones completadas y menor carga de volumen total",
+            "No provocó ningún cambio respecto a las demás"
+          ],
+          "correct": 2,
+          "explanation": "El estudio encontró que el VBT dio como resultado un menor número de repeticiones completadas y una menor carga de volumen total."
+        },
+        {
+          "question": "¿Qué ocurrió con la altura de los saltos y la fuerza vertical entre los tres métodos?",
+          "options": [
+            "Hubo diferencias muy significativas",
+            "No se detectaron diferencias significativas entre los protocolos",
+            "El método PBT fue el único que funcionó",
+            "El rendimiento de salto disminuyó a cero"
+          ],
+          "correct": 1,
+          "explanation": "El texto señala que no se detectaron diferencias significativas entre los protocolos en la fuerza vertical ni en la altura del salto."
+        },
+        {
+          "question": "¿Cuál fue uno de los límites del estudio mencionados?",
+          "options": [
+            "Que solo midió las respuestas inmediatas y no evaluó adaptaciones a largo plazo",
+            "Que participaron miles de personas",
+            "Que se hizo en el espacio exterior",
+            "Que no se midió la fuerza"
+          ],
+          "correct": 0,
+          "explanation": "El estudio analizó las respuestas inmediatas tras el ejercicio, por lo que no aporta datos sobre las adaptaciones a largo plazo."
+        }
+      ],
+      "scientific_score": 85,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 26,
+        "methodology": 22,
+        "analysis": 17,
+        "sample_or_sources": 11,
+        "transparency": 9
+      },
+      "study_design": "Ensayo cruzado aleatorizado (Randomized Crossover Study)",
+      "scientific_reason": "El estudio presenta un diseño cruzado aleatorizado muy riguroso para comparar tres métodos de entrenamiento de fuerza en velocistas entrenados, midiendo variables biomecánicas y de rendimiento de salto. La puntuación es alta debido a su sólida metodología y su relevancia directa en biomecánica y ciencias del deporte, aunque el tamaño de muestra es moderado (18 participantes).",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43129773",
+      "authors": "",
+      "paper_title": "Mechanical Output and Post-exercise Jump Responses to Percentage-Based, Repetitions-in-Reserve, and Velocity-Based Back-Squat Training in Trained Sprinters: A Randomized Crossover Study.",
+      "journal": "Journal of sports science & medicine",
+      "year": "2026",
+      "doi": "10.52082/jssm.2026.915",
+      "pmid": "43129773",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129773/",
+      "source": "PubMed",
+      "published_at": "2026-12-04",
+      "evidence_window_years": 5
+    },
+    {
       "category": "Nutrición",
       "icon": "🥩",
       "type": "Investigación",
