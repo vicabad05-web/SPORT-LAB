@@ -1,6 +1,101 @@
 {
   "articles": [
     {
+      "category": "Salud",
+      "icon": "✋",
+      "type": "Investigación",
+      "title": "Tecnología y superación: Cómo recuperar la movilidad de las manos tras una quemadura",
+      "teaser": "¿Sabías que los sistemas tecnológicos avanzados pueden ayudar a los pacientes a recuperar la fuerza y el movimiento de sus manos después de sufrir quemaduras?",
+      "question": "Alguna vez te has roto un hueso o te has hecho una herida en la mano y te ha costado mover los dedos? Imagina lo difícil que es recuperarse tras una quemadura grave.",
+      "study": "Los investigadores quisieron comprobar los efectos de utilizar un sistema de evaluación y entrenamiento de la función de la mano como apoyo a la rehabilitación tradicional en pacientes que habían sufrido quemaduras en las manos.",
+      "method": "Se realizó un estudio con 32 pacientes divididos en dos grupos durante 4 semanas. Un grupo recibió solo rehabilitación convencional (rutinas habituales), mientras que el otro grupo combinó la rehabilitación convencional con un sistema tecnológico específico de evaluación y entrenamiento de la mano. Se midieron aspectos como el rango de movimiento de las articulaciones, la fuerza de agarre y pellizco, el dolor, el picor y la capacidad para realizar actividades de la vida diaria.",
+      "results": "Al cabo de 4 semanas, ambos grupos mejoraron su movilidad y fuerza en comparación con el inicio del estudio. Sin embargo, el grupo que utilizó el sistema tecnológico junto con la rehabilitación tradicional obtuvo una tasa de mejoría significativamente mayor, con una fuerza de agarre y pellizco mayores, y mejores puntuaciones en tareas cotidianas como comer, bañarse o vestirse.",
+      "explained": "Cuando una persona sufre una quemadura en las manos, la piel y los tejidos pueden volverse rígidos, dificultando el movimiento y la fuerza. La rehabilitación física busca estirar los tejidos y activar los músculos mediante ejercicio constante. El uso de sistemas tecnológicos de entrenamiento añade un componente interactivo y específico que ayuda a estimular el sistema neuromuscular de forma más precisa, mejorando la coordinación y la fuerza de los dedos y la mano para recuperar la autonomía en el día a día.",
+      "limits": "El estudio presenta limitaciones como un tamaño de muestra pequeño (solo 32 pacientes) y una duración relativamente corta de la observación (4 semanas), por lo que se necesitan más investigaciones para comprobar los efectos a largo plazo.",
+      "takeaway": "Combinar la rehabilitación tradicional con sistemas tecnológicos específicos de entrenamiento ayuda a mejorar notablemente la fuerza, la movilidad y la autonomía en pacientes con quemaduras en las manos.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué se comparó principalmente en los dos grupos de pacientes?",
+          "options": [
+            "Rehabilitación convencional frente a rehabilitación convencional más un sistema tecnológico",
+            "Entrenamiento de fuerza frente a entrenamiento de resistencia cardiovascular",
+            "Dieta rica en proteínas frente a dieta vegetariana",
+            "Fisioterapia por la mañana frente a fisioterapia por la tarde"
+          ],
+          "correct": 0,
+          "explanation": "El estudio dividió a los pacientes en un grupo de rehabilitación convencional y otro que añadía el sistema tecnológico de evaluación y entrenamiento."
+        },
+        {
+          "question": "¿Cuánto tiempo duró la intervención evaluada en el estudio?",
+          "options": [
+            "1 semana",
+            "4 semanas",
+            "6 meses",
+            "1 año"
+          ],
+          "correct": 1,
+          "explanation": "Las evaluaciones se realizaron antes del tratamiento y a las 4 semanas de haber comenzado."
+        },
+        {
+          "question": "¿Qué ventaja principal mostró el grupo que usó el sistema tecnológico?",
+          "options": [
+            "Perdió peso más rápido",
+            "Durmió mejor por las noches",
+            "Mayor mejoría en fuerza de agarre, pellizco y actividades diarias",
+            "Desaparición total de cualquier cicatriz"
+          ],
+          "correct": 2,
+          "explanation": "El grupo con el sistema tecnológico obtuvo una tasa de mejoría superior en fuerza y en la capacidad para realizar tareas cotidianas."
+        },
+        {
+          "question": "¿Cuál fue una de las limitaciones del estudio?",
+          "options": [
+            "El uso de una muestra pequeña de pacientes",
+            "Que no se midió la fuerza",
+            "Que todos los pacientes eran deportistas de élite",
+            "Que duró 10 años"
+          ],
+          "correct": 0,
+          "explanation": "El estudio contó con un total de 32 pacientes, lo cual es un tamaño de muestra reducido."
+        },
+        {
+          "question": "¿Qué aspecto de la vida diaria se evaluó mediante la escala FIM?",
+          "options": [
+            "La velocidad al correr",
+            "La capacidad de autocuidado como comer, bañarse o vestirse",
+            "El rendimiento escolar",
+            "La habilidad para tocar instrumentos musicales"
+          ],
+          "correct": 1,
+          "explanation": "La subescala de autocuidado de la FIM midió dimensiones como comer, arreglarse, bañarse, vestirse y usar el baño."
+        }
+      ],
+      "scientific_score": 75,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 22,
+        "methodology": 18,
+        "analysis": 15,
+        "sample_or_sources": 11,
+        "transparency": 9
+      },
+      "study_design": "Estudio de cohortes retrospectivo",
+      "scientific_reason": "El estudio aborda la rehabilitación de la función de la mano mediante sistemas de entrenamiento específicos, lo cual es muy relevante para la fisioterapia y la recuperación funcional. Presenta un diseño de cohortes con un grupo de control, análisis estadísticos claros y conclusiones fundamentadas en los datos, aunque la muestra es reducida (32 pacientes) y el resumen no detalla todas las posibles limitaciones de sesgo retrospectivo.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43144852",
+      "authors": "",
+      "paper_title": "[Effects of a hand function assessment and training system for hand function rehabilitation in burn patients].",
+      "journal": "Zhonghua shao shang yu chuang mian xiu fu za zhi",
+      "year": "2026",
+      "doi": "10.3760/cma.j.cn501225-20250715-00306",
+      "pmid": "43144852",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144852/",
+      "source": "PubMed",
+      "published_at": "2026-12-07",
+      "evidence_window_years": 5
+    },
+    {
       "category": "Biomecánica",
       "icon": "⚡",
       "type": "Investigación",
