@@ -2,6 +2,101 @@
   "articles": [
     {
       "category": "Salud",
+      "icon": "🧠",
+      "type": "Investigación",
+      "title": "Migrañas y estilo de vida: ¿puede el método SEEDS ayudarnos?",
+      "teaser": "¿Sabías que pequeños hábitos diarios como dormir bien o hacer ejercicio pueden influir en las migrañas? Un nuevo estudio analiza el marco SEEDS.",
+      "question": "¿Crees que lo que comemos, cómo dormimos o cuánto nos movemos puede afectar a dolores de cabeza como la migraña?",
+      "study": "Los investigadores quisieron revisar cómo la modificación del estilo de vida puede servir como estrategia complementaria para reducir la frecuencia y la intensidad de las migrañas, utilizando un marco estructurado llamado SEEDS.",
+      "method": "Realizaron una revisión narrativa buscando en la base de datos PubMed hasta julio de 2026. Combinaron términos relacionados con la migraña y el dolor de cabeza con cada uno de los cinco componentes del acrónimo SEEDS: Sueño (Sleep), Ejercicio (Exercise), Dieta (Eating), Diario (Diary) y Estrés (Stress).",
+      "results": "El estudio encontró que el ejercicio aeróbico regular puede reducir la frecuencia de las migrañas mediante mecanismos biológicos, aunque la certeza de la evidencia es muy baja. En cuanto a la dieta, comer a horas regulares ayuda con independencia del peso, y la dieta cetogénica muestra efectos prometedores a corto plazo pero con estudios no controlados. El manejo del estrés (con terapias o relajación) puede reducir aproximadamente un día de migraña al mes.",
+      "explained": "El marco SEEDS agrupa cinco pilares de la vida diaria que afectan a nuestro cerebro. Por ejemplo, el ejercicio activa sustancias en el cuerpo relacionadas con el bienestar y la reducción de la inflamación. Sin embargo, los científicos recuerdan que la evidencia científica varía mucho entre los distintos apartados y que se necesitan más investigaciones conjuntas para entenderlo del todo.",
+      "limits": "La literatura analizada es muy heterogénea. En algunos dominios, como el ejercicio o la dieta, la certeza de la evidencia es baja o muy baja debido a limitaciones metodológicas y estudios no controlados.",
+      "takeaway": "Cuidar hábitos como el sueño, el ejercicio físico regular y la gestión del estrés forma parte de una estrategia útil para prevenir y controlar las migrañas, aunque la ciencia sigue investigando los detalles exactos de cada factor.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué significan las siglas SEEDS en este estudio?",
+          "options": [
+            "Sueño, Ejercicio, Dieta, Diario y Estrés",
+            "Salud, Energía, Esfuerzo, Dieta y Sueño",
+            "Sistema, Estiramiento, Energía, Digestión y Salud",
+            "Sueño, Esfuerzo, Dolor, Dieta y Estrés"
+          ],
+          "correct": 0,
+          "explanation": "El acrónimo SEEDS corresponde a Sleep (Sueño), Exercise (Ejercicio), Eating (Dieta), Diary (Diario) y Stress (Estrés)."
+        },
+        {
+          "question": "Según el estudio, ¿cómo puede ayudar el ejercicio aeróbico regular frente a la migraña?",
+          "options": [
+            "Curándola de forma definitiva en el 100% de los casos",
+            "A través de mecanismos endocannabinoides, opioides y antiinflamatorios",
+            "Aumentando el estrés diario",
+            "Evitando por completo la necesidad de dormir"
+          ],
+          "correct": 1,
+          "explanation": "El artículo señala que el ejercicio puede reducir la frecuencia de las migrañas a través de mecanismos antiinflamatorios, opioides y endocannabinoides."
+        },
+        {
+          "question": "¿Qué relación se destaca sobre la dieta en el estudio?",
+          "options": [
+            "Comer a horas regulares es útil independientemente del peso",
+            "Las dietas extremas curan la migraña al instante",
+            "La comida rápida previene los dolores de cabeza",
+            "No importa cuándo se coma"
+          ],
+          "correct": 0,
+          "explanation": "El estudio indica que el consejo de comer a intervalos regulares se aplica con independencia del peso o de otras condiciones de salud."
+        },
+        {
+          "question": "Cuál es una de las limitaciones mencionadas sobre la evidencia científica actual?",
+          "options": [
+            "Que todos los estudios son idénticos",
+            "Que la literatura es muy heterogénea y la certeza de la evidencia es baja en algunos dominios",
+            "Que ya no se investiga sobre migrañas",
+            "Que los diarios de dolor de cabeza son ilegales"
+          ],
+          "correct": 1,
+          "explanation": "Los autores destacan que la literatura es heterogénea y que la certeza de la evidencia varía, siendo muy baja en algunas intervenciones de ejercicio o dieta."
+        },
+        {
+          "question": "¿Qué tipo de estudio realizaron los autores?",
+          "options": [
+            "Un ensayo clínico con animales",
+            "Una revisión narrativa basada en la búsqueda en PubMed",
+            "Un experimento de física cuántica",
+            "Una encuesta a deportistas de élite"
+          ],
+          "correct": 1,
+          "explanation": "El texto especifica que se realizó una revisión narrativa a través de una búsqueda en PubMed."
+        }
+      ],
+      "scientific_score": 75,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 23,
+        "methodology": 18,
+        "analysis": 14,
+        "sample_or_sources": 12,
+        "transparency": 8
+      },
+      "study_design": "Revisión narrativa",
+      "scientific_reason": "El estudio aborda de manera directa la relación entre el estilo de vida (sueño, ejercicio, dieta, diario y estrés) y las migrañas, conectando fuertemente con la salud y la fisiología deportiva. Su diseño como revisión narrativa en PubMed le otorga buena base de fuentes, aunque la heterogeneidad de la literatura previa limita la certeza de la evidencia en algunos dominios.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43158636",
+      "authors": "",
+      "paper_title": "Lifestyle and migraine: Neurobiological mechanisms and clinical evidence of the SEEDS framework. A narrative review.",
+      "journal": "Cephalalgia : an international journal of headache",
+      "year": "2026",
+      "doi": "10.1177/03331024261511908",
+      "pmid": "43158636",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158636/",
+      "source": "PubMed",
+      "published_at": "2026-12-09",
+      "evidence_window_years": 5
+    },
+    {
+      "category": "Salud",
       "icon": "✋",
       "type": "Investigación",
       "title": "Tecnología y superación: Cómo recuperar la movilidad de las manos tras una quemadura",
