@@ -2,6 +2,101 @@
   "articles": [
     {
       "category": "Salud",
+      "icon": "🧬",
+      "type": "Investigación",
+      "title": "¿Tus genes deciden cómo reacciona tu corazón al hacer ejercicio?",
+      "teaser": "Un nuevo estudio descubre cómo ciertas variantes genéticas asociadas a enfermedades del corazón también influyen en cómo cambian tus pulsaciones al hacer deporte.",
+      "question": "¿Te has fijado en cómo late tu corazón cuando corres y cuánto tarda en calmarse después? ¿Crees que la genética tiene algo que ver?",
+      "study": "Los científicos querían investigar si variaciones en el ADN relacionadas con la enfermedad coronaria (problemas del corazón) también afectan a la dinámica de la frecuencia cardíaca durante el ejercicio y la recuperación.",
+      "method": "Analizaron a 665 personas de una población de Hungría. Los participantes realizaron una prueba de esfuerzo sencilla (el test de escalón YMCA de 3 minutos). Los investigadores midieron sus pulsaciones en reposo, justo después de terminar el ejercicio, y durante la recuperación a los 5 y 10 minutos. Además, estudiaron su ADN para buscar 16 pequeños cambios genéticos (llamados SNPs) y crearon una puntuación de riesgo genético.",
+      "results": "Ocho de los cambios genéticos estudiados mostraron una relación clara con cómo cambia la frecuencia cardíaca durante el esfuerzo y la recuperación. En concreto, cuatro de ellos (llamados rs6725887, rs964184, rs9349379 y rs1746048) se asociaron individualmente de forma significativa con los cambios en las pulsaciones. Además, al juntar los datos de las variantes en una puntuación global, vieron que esta puntuación estaba muy relacionada con las pulsaciones durante el ejercicio y en los minutos posteriores de recuperación.",
+      "explained": "Cuando haces ejercicio, tu corazón se acelera para bombear más sangre y oxígeno a tus músculos. Este proceso está controlado por tu sistema nervioso (el que regula el ritmo cardíaco sin que tú lo pienses) y por tu condición física. Este estudio demuestra que tu ADN también juega un papel en cómo responde tu corazón al esfuerzo y en la rapidez con la que se recupera después. Es decir, la genética influye en la 'maquinaria' de regulación cardiovascular.",
+      "limits": "El estudio se realizó en una población concreta (la húngara) y es de tipo observacional, lo que significa que muestra una relación o asociación entre los genes y las pulsaciones, pero no demuestra que los genes sean la única causa directa. Faltan más estudios en otros grupos de personas para confirmar estos resultados.",
+      "takeaway": "Tu genética influye en cómo reacciona tu corazón y se recupera tras el esfuerzo físico, conectando la salud de tu sistema cardiovascular con pequeños detalles de tu ADN.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué prueba física realizaron los participantes del estudio?",
+          "options": [
+            "Una maratón completa de 42 kilómetros",
+            "Un test de escalón YMCA de 3 minutos",
+            "Una prueba de fuerza máxima en gimnasio",
+            "Un sprint de 100 metros lisos"
+          ],
+          "correct": 1,
+          "explanation": "El estudio utilizó el test de escalón YMCA de 3 minutos para evaluar la respuesta de la frecuencia cardíaca al ejercicio."
+        },
+        {
+          "question": "¿Qué midieron los investigadores en relación con el corazón?",
+          "options": [
+            "El tamaño exacto de las aurículas",
+            "La cantidad de sangre bombeada por latido",
+            "La frecuencia cardíaca en reposo, tras el ejercicio y en la recuperación",
+            "La presión arterial máxima y mínima únicamente"
+          ],
+          "correct": 2,
+          "explanation": "Midieron la frecuencia cardíaca en reposo, inmediatamente después de hacer ejercicio y durante la recuperación a los 5 y 10 minutos."
+        },
+        {
+          "question": "¿Qué relación encontraron los científicos con los genes analizados?",
+          "options": [
+            "Que no existe ninguna relación entre el ADN y el deporte",
+            "Que ciertas variantes genéticas asociadas a problemas cardíacos influyen en la dinámica de las pulsaciones",
+            "Que los genes impiden por completo hacer ejercicio",
+            "Que el ADN cambia instantáneamente al hacer el test de escalón"
+          ],
+          "correct": 1,
+          "explanation": "El estudio encontró que varias variantes genéticas asociadas con la enfermedad coronaria influyen significativamente en la dinámica de la frecuencia cardíaca durante el ejercicio."
+        },
+        {
+          "question": "Según el texto, ¿qué tipo de estudio se realizó?",
+          "options": [
+            "Un ensayo clínico con medicamentos",
+            "Una cohorte observacional",
+            "Una intervención nutricional de larga duración",
+            "Un estudio puramente informático sin personas"
+          ],
+          "correct": 1,
+          "explanation": "Se analizó una población en forma de estudio de cohorte observacional para ver la relación entre los datos genéticos y las pulsaciones."
+        },
+        {
+          "question": "¿Cuál es una de las limitaciones del estudio mencionadas?",
+          "options": [
+            "Que solo participaron animales",
+            "Que es un estudio observacional y se hizo en una población específica",
+            "Que los resultados solo sirven para deportistas de élite mundial",
+            "Que no se midieron las pulsaciones en ningún momento"
+          ],
+          "correct": 1,
+          "explanation": "El estudio se realizó en una población concreta y es observacional, por lo que se necesitan más investigaciones para confirmar los datos en otros grupos."
+        }
+      ],
+      "scientific_score": 82,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 25,
+        "methodology": 20,
+        "analysis": 17,
+        "sample_or_sources": 12,
+        "transparency": 8
+      },
+      "study_design": "Estudio de cohorte observacional",
+      "scientific_reason": "El estudio tiene una alta relevancia para la fisiología del ejercicio y la salud cardiovascular al conectar la genética con la respuesta de la frecuencia cardíaca al esfuerzo. Utiliza un diseño de cohorte adecuado, análisis estadísticos sólidos (como regresiones lineales ajustadas y puntuaciones de riesgo genético) y una muestra de tamaño considerable (665 participantes). Aunque es observacional y no establece causalidad directa, presenta de forma clara los resultados y sus limitaciones.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43167915",
+      "authors": "",
+      "paper_title": "The impact of coronary heart disease-associated genetic variants on heart rate dynamics.",
+      "journal": "Human genomics",
+      "year": "2026",
+      "doi": "10.1186/s40246-026-01035-5",
+      "pmid": "43167915",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167915/",
+      "source": "PubMed",
+      "published_at": "2026-12-12",
+      "evidence_window_years": 5
+    },
+    {
+      "category": "Salud",
       "icon": "🧠",
       "type": "Investigación",
       "title": "Migrañas y estilo de vida: ¿puede el método SEEDS ayudarnos?",
