@@ -2,6 +2,101 @@
   "articles": [
     {
       "category": "Salud",
+      "icon": "🫀",
+      "type": "Investigación",
+      "title": "El estilo de vida mediterráneo: ¿clave para proteger el corazón?",
+      "teaser": "¿Sabías que comer bien, moverte, descansar y socializar forman parte de una misma receta para cuidar tu corazón?",
+      "question": "¿Crees que hacer ejercicio y comer verduras puede ayudar a una persona que ya ha tenido problemas de corazón?",
+      "study": "Un equipo de científicos quiso investigar si seguir el llamado 'Índice de Estilo de Vida Mediterráneo' (MEDLIFE) ayudaba a reducir el riesgo de nuevos problemas cardiovasculares y de mortalidad en adultos del Reino Unido que ya habían sufrido un episodio de este tipo en el pasado.",
+      "method": "Para ello, analizaron a 5.851 personas de entre 40 y 70 años con antecedentes de problemas del corazón. Los investigadores midieron su estilo de vida mediante 25 recomendaciones divididas en tres bloques: consumo de alimentos mediterráneos, hábitos alimentarios, y la práctica de actividad física, descanso, hábitos sociales y convivencia. Después, hicieron un seguimiento a los participantes durante más de una década (entre 10 y 12 años).",
+      "results": "Los resultados mostraron que las personas que seguían con más intensidad el estilo de vida mediterráneo tenían un riesgo menor de sufrir nuevos problemas graves de corazón en comparación con las que lo seguían menos. Concretamente, el grupo con mayor puntuación presentó una reducción destacada en el riesgo de mortalidad por causa cardiovascular y por todas las causas.",
+      "explained": "Este estudio demuestra que un estilo de vida saludable no depende de un solo factor aislado. El índice MEDLIFE combina la alimentación tradicional mediterránea con el movimiento diario, el descanso adecuado y el contacto social. Todos estos aspectos en conjunto ayudan a que el organismo funcione mejor y protegen el sistema cardiovascular, incluso en personas que ya han tenido dolencias cardíacas previas.",
+      "limits": "Los autores señalan que se trata de un estudio observacional realizado en una población concreta del Reino Unido, por lo que muestra asociaciones pero no puede demostrar una relación directa de causa y efecto de forma absoluta.",
+      "takeaway": "Combinar una buena alimentación, actividad física, descanso y relaciones sociales saludables es una estrategia muy potente para cuidar la salud de nuestro corazón a lo largo de los años.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué evalúa principalmente el índice MEDLIFE?",
+          "options": [
+            "Solo las horas de sueño diarias",
+            "La adherencia al estilo de vida tradicional mediterráneo (dieta, ejercicio, descanso y socialización)",
+            "Únicamente el consumo de pescado",
+            "El rendimiento en pruebas de velocidad"
+          ],
+          "correct": 1,
+          "explanation": "El índice MEDLIFE abarca 25 recomendaciones que incluyen dieta mediterránea, hábitos alimentarios, actividad física, descanso y convivencia social."
+        },
+        {
+          "question": "¿A qué grupo de personas se hizo el seguimiento en esta investigación?",
+          "options": [
+            "A deportistas profesionales de élite",
+            "A niños en edad escolar",
+            "A adultos británicos con antecedentes de problemas cardiovasculares graves",
+            "A personas que vivían exclusivamente en España e Italia"
+          ],
+          "correct": 2,
+          "explanation": "El estudio incluyó a 5.851 adultos del Reino Unido de entre 40 y 70 años con un historial previo de eventos cardiovasculares."
+        },
+        {
+          "question": "¿Qué relación se encontró entre el estilo de vida mediterráneo y los nuevos problemas de corazón?",
+          "options": [
+            "A mayor seguimiento del estilo de vida mediterráneo, menor riesgo de nuevos problemas",
+            "No se encontró ninguna relación",
+            "Un estilo de vida saludable aumentaba el riesgo de problemas",
+            "Solo importaba hacer ejercicio sin importar la dieta"
+          ],
+          "correct": 0,
+          "explanation": "Las personas en el grupo con mayor puntuación en el MEDLIFE mostraron un riesgo significativamente menor de sufrir nuevos eventos cardiovasculares."
+        },
+        {
+          "question": "¿Cuánto tiempo duró aproximadamente el seguimiento de los participantes?",
+          "options": [
+            "Unas pocas semanas",
+            "Exactamente un año",
+            "Entre 10 y 12 años",
+            "Más de medio siglo"
+          ],
+          "correct": 2,
+          "explanation": "El estudio tuvo una mediana de seguimiento de entre 10,2 y 12,1 años."
+        },
+        {
+          "question": "Según lo explicado, ¿puede este tipo de estudio asegurar una causa y efecto absoluta?",
+          "options": [
+            "Sí, porque se preguntó a todo el mundo",
+            "No, al ser un estudio observacional muestra asociaciones pero no una causalidad directa",
+            "Sí, porque se realizó en un laboratorio",
+            "Solo si los participantes son menores de edad"
+          ],
+          "correct": 1,
+          "explanation": "Los estudios observacionales detectan patrones y asociaciones entre variables, pero tienen limitaciones para probar una relación directa de causa y efecto."
+        }
+      ],
+      "scientific_score": 85,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 26,
+        "methodology": 21,
+        "analysis": 17,
+        "sample_or_sources": 13,
+        "transparency": 8
+      },
+      "study_design": "Estudio de cohortes prospectivo",
+      "scientific_reason": "El estudio presenta una alta relevancia para la salud, la nutrición y la actividad física, al analizar una cohorte amplia y un seguimiento prolongado. Utiliza modelos de regresión robustos y ajustados por factores de confusión, aunque al ser un estudio observacional no puede establecer una causalidad directa.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43173417",
+      "authors": "",
+      "paper_title": "Mediterranean lifestyle and risk of recurrent cardiovascular events: a prospective study from the UK biobank.",
+      "journal": "The international journal of behavioral nutrition and physical activity",
+      "year": "2026",
+      "doi": "10.1186/s12966-026-01982-1",
+      "pmid": "43173417",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173417/",
+      "source": "PubMed",
+      "published_at": "2026-12-15",
+      "evidence_window_years": 5
+    },
+    {
+      "category": "Salud",
       "icon": "🧬",
       "type": "Investigación",
       "title": "¿Tus genes deciden cómo reacciona tu corazón al hacer ejercicio?",
