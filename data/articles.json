@@ -2,6 +2,101 @@
   "articles": [
     {
       "category": "Salud",
+      "icon": "❤️",
+      "type": "Investigación",
+      "title": "Inteligencia artificial y tecnología para medir la presión arterial con mayor precisión",
+      "teaser": "¿Sabías que la tecnología y las matemáticas pueden unirse para mejorar cómo medimos señales vitales como la presión arterial a partir de los latidos?",
+      "question": "¿Cómo crees que un ordenador puede ayudar a los médicos a calcular la presión arterial de una persona sin necesidad de usar métodos tradicionales complejos?",
+      "study": "Los investigadores querían resolver un problema importante en medicina y tecnología: medir la presión arterial con gran precisión es difícil cuando hay pocos datos de los pacientes y cada persona tiene características físicas muy diferentes. Para solucionarlo, mejoraron un modelo matemático basado en inteligencia artificial llamado INN-PAR, utilizando señales del cuerpo (como las que detecta el dedo mediante una luz, llamadas PPG) para reconstruir la presión arterial (ABP).",
+      "method": "El equipo científico mejoró un sistema informático añadiendo módulos de convolución multiescala, mecanismos de atención y una herramienta avanzada llamada GatedSECA para extraer mejor los detalles importantes del pulso. Además, utilizaron una técnica llamada 'aprendizaje por transferencia' (transfer learning), que permite aprovechar conocimientos previos de un modelo ya entrenado para adaptarlo rápidamente a datos nuevos de pacientes con pocos registros disponibles.",
+      "results": "Los resultados mostraron que el modelo mejorado (INN-PAR) consiguió errores medios muy bajos (MAE) al medir la presión arterial sistólica (SBP), diastólica (DBP) y la presión arterial media (MAP), con valores de 3.97 mmHg, 2.08 mmHg y 2.28 mmHg respectivamente. Al aplicar el aprendizaje por transferencia para adaptarlo a pequeños grupos de datos de nuevos pacientes, los errores se mantuvieron en niveles precisos de 4.32 mmHg, 2.12 mmHg y 2.34 mmHg.",
+      "explained": "Cuando nuestro corazón late, la sangre viaja por las arterias provocando ondas de presión. Dispositivos especiales pueden registrar el paso de esta sangre mediante sensores de luz (fotopletismografía o PPG). Sin embargo, transformar esa señal luminosa en una medida exacta de la presión arterial es muy complejo debido a que cada cuerpo humano es diferente. Los investigadores han usado inteligencia artificial avanzada para 'enseñar' a un programa informático a interpretar mejor estas ondas de pulso, logrando resultados muy precisos incluso cuando se dispone de pocos datos de un paciente concreto.",
+      "limits": "El estudio se ha probado utilizando conjuntos de datos públicos disponibles, por lo que todavía es necesario comprobar cómo se comporta este modelo en situaciones reales del día a día y con una mayor diversidad de personas.",
+      "takeaway": "La combinación de inteligencia artificial y señales físicas del cuerpo abre nuevas puertas para desarrollar tecnologías de salud más precisas y adaptadas a cada individuo.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué tipo de señal utilizaron los investigadores para reconstruir la presión arterial?",
+          "options": [
+            "Señales de temperatura corporal",
+            "Señales de fotopletismografía (PPG)",
+            "Señales de actividad cerebral",
+            "Señales de masa muscular"
+          ],
+          "correct": 1,
+          "explanation": "El estudio se basó en la reconstrucción de la presión arterial a partir de señales de fotopletismografía (PPG)."
+        },
+        {
+          "question": "¿Qué técnica se utilizó para solucionar el problema de la escasez de datos en nuevos pacientes?",
+          "options": [
+            "Aprendizaje por transferencia (transfer learning)",
+            "Entrenamiento físico guiado",
+            "Dietas especiales de recuperación",
+            "Estudios en animales"
+          ],
+          "correct": 0,
+          "explanation": "Se empleó el aprendizaje por transferencia para adaptar un modelo ya entrenado a los datos de nuevos pacientes con pocos registros."
+        },
+        {
+          "question": "¿Cómo se llama el modelo principal desarrollado o mejorado en este estudio?",
+          "options": [
+            "INN-PAR",
+            "GPS-SPORT",
+            "PPG-ACTIVE",
+            "HEART-MAP"
+          ],
+          "correct": 0,
+          "explanation": "El modelo propuesto y mejorado en el estudio es el INN-PAR."
+        },
+        {
+          "question": "¿Qué mide principalmente la presión sistólica (SBP) en relación con el corazón?",
+          "options": [
+            "La presión cuando el corazón está relajado",
+            "La presión arterial en los músculos",
+            "El volumen de oxígeno en sangre",
+            "La presión cuando el corazón se contrae"
+          ],
+          "correct": 3,
+          "explanation": "La presión sistólica se refiere a la presión arterial cuando el corazón se contrae."
+        },
+        {
+          "question": "¿Cuál es una de las limitaciones mencionadas en el estudio?",
+          "options": [
+            "Que los ordenadores ya no son útiles",
+            "Que se probó con conjuntos de datos públicos y falta evaluar su rendimiento en situaciones reales y con más diversidad",
+            "Que el estudio dura más de diez años",
+            "Que no se midió ningún parámetro numérico"
+          ],
+          "correct": 1,
+          "explanation": "El estudio utilizó datos públicos, por lo que se requiere seguir probando el método en escenarios reales y variados."
+        }
+      ],
+      "scientific_score": 75,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 20,
+        "methodology": 20,
+        "analysis": 15,
+        "sample_or_sources": 12,
+        "transparency": 8
+      },
+      "study_design": "Estudio metodológico y computacional",
+      "scientific_reason": "El estudio presenta una alta relevancia para la salud y el control fisiológico mediante tecnología aplicada a la medición de la presión arterial, con un diseño metodológico computacional sólido y resultados cuantitativos claros sobre conjuntos de datos públicos, aunque presenta limitaciones en cuanto a la diversidad de muestras en entornos de vida real.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43177176",
+      "authors": "",
+      "paper_title": "Blood Pressure Measurement Based on an Improved INN-PAR Model and Transfer Learning.",
+      "journal": "Sensors (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/s26237590",
+      "pmid": "43177176",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177176/",
+      "source": "PubMed",
+      "published_at": "2026-12-16",
+      "evidence_window_years": 5
+    },
+    {
+      "category": "Salud",
       "icon": "🫀",
       "type": "Investigación",
       "title": "El estilo de vida mediterráneo: ¿clave para proteger el corazón?",
