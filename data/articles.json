@@ -2,6 +2,101 @@
   "articles": [
     {
       "category": "Salud",
+      "icon": "🧠",
+      "type": "Investigación",
+      "title": "¿Tus hábitos diarios determinan cómo ves tu futuro?",
+      "teaser": "Un estudio con casi 15.000 personas descubre que cuidar hábitos como dormir bien o hacer ejercicio no solo mejora tu salud física, sino también tu optimismo y metas de futuro.",
+      "question": "¿Crees que dormir mal o no hacer ejercicio puede afectar a cómo imaginas tus metas profesionales en el futuro?",
+      "study": "Los científicos querían investigar si existe una relación entre seguir hábitos de vida saludables (como hacer ejercicio, dormir bien o no fumar) y lo que llaman el 'enfoque en oportunidades' o FOO (un concepto que mide cómo los trabajadores visualizan sus metas y posibilidades futuras en su carrera).",
+      "method": "Para averiguarlo, analizaron a 14.910 empleados mayores de 18 años de siete grandes empresas en Japón. Evaluaron siete hábitos de salud (los conocidos como hábitos de Breslow) mediante cuestionarios y midieron el optimismo u oportunidades futuras con una escala específica. Utilizaron análisis estadísticos avanzados teniendo en cuenta diferentes grupos de edad.",
+      "results": "Los resultados mostraron que cuantas más costumbres saludables acumulaban las personas, mayor era su puntuación en 'enfoque en oportunidades' (FOO). Quienes seguían los 7 hábitos saludables tenían una perspectiva de futuro mucho más positiva que los que solo cumplían dos o menos. Entre los hábitos individuales, dormir adecuadamente fue el que mostró una relación más fuerte, seguido por la actividad física regular y evitar picar entre horas.",
+      "explained": "A veces pensamos que comer bien, dormir las horas necesarias o movernos sirve únicamente para no coger peso o estar en forma física. Sin embargo, nuestro cerebro y nuestro cuerpo están conectados. Dormir bien ayuda a que nuestro sistema nervioso funcione de manera óptima, mejorando la concentración, el estado de ánimo y la motivación. Por su parte, la actividad física libera sustancias que reducen el estrés y aumentan la energía mental. Este estudio sugiere que llevar un estilo de vida saludable alimenta una actitud mental más positiva y optimista hacia lo que está por venir.",
+      "limits": "Dado que este estudio es de tipo transversal (es una 'fotografía' tomada en un momento concreto), los científicos avisan de que no se puede demostrar al 100% que los hábitos saludables causen directamente una mejor visión del futuro, ya que también podría ocurrir que las personas más optimistas cuiden mejor de su salud.",
+      "takeaway": "Cuidar tu salud durmiendo bien, haciendo ejercicio y comiendo de forma equilibrada no solo beneficia a tus músculos y a tu corazón, sino también a tu bienestar mental y a cómo imaginas y afrontas tus metas de futuro.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué aspecto evaluaba principalmente la escala FOO utilizada en el estudio?",
+          "options": [
+            "La fuerza muscular y la resistencia cardiovascular.",
+            "Las creencias de los trabajadores sobre sus metas y posibilidades futuras en su carrera.",
+            "La cantidad de horas que duermen los empleados.",
+            "El índice de masa corporal ideal."
+          ],
+          "correct": 1,
+          "explanation": "FOO significa 'Focus on Opportunities' y refleja los pensamientos de las personas sobre sus metas y oportunidades futuras en el ámbito laboral."
+        },
+        {
+          "question": "¿Cuál fue el tamaño aproximado de la muestra analizada en la investigación?",
+          "options": [
+            "1.500 personas",
+            "150 personas",
+            "Casi 15.000 personas",
+            "Más de 100.000 personas"
+          ],
+          "correct": 2,
+          "explanation": "El estudio se realizó con exactamente 14.910 empleados de siete grandes empresas en Japón."
+        },
+        {
+          "question": "¿Qué hábito de vida individual mostró la relación más fuerte con una mejor perspectiva de futuro?",
+          "options": [
+            "El consumo moderado de alcohol.",
+            "Dormir adecuadamente.",
+            "No fumar nunca.",
+            "Desayunar todos los días."
+          ],
+          "correct": 1,
+          "explanation": "El estudio señala que dormir adecuadamente mostró la asociación independiente más fuerte con la puntuación de enfoque en oportunidades."
+        },
+        {
+          "question": "Según el diseño del estudio (transversal), ¿qué no se puede asegurar con total seguridad?",
+          "options": [
+            "Que los datos se recogieron en Japón.",
+            "Que participaron trabajadores mayores de 18 años.",
+            "Que los hábitos saludables causen directamente el optimismo de manera definitiva (relación de causalidad).",
+            "Que se utilizaron cuestionarios."
+          ],
+          "correct": 2,
+          "explanation": "Los estudios transversales muestran asociaciones o correlaciones, pero al ser una 'fotografía' en un momento dado, no pueden demostrar una relación causa-efecto absoluta."
+        },
+        {
+          "question": "¿Qué tipo de relación observaron los científicos entre el número de hábitos saludables y la puntuación de futuro?",
+          "options": [
+            "Una relación de dosis-respuesta (a más hábitos saludables, mayor puntuación de futuro).",
+            "Una relación negativa (a más hábitos, peor perspectiva).",
+            "No se encontró ninguna relación.",
+            "Solo afectaba a los menores de 18 años."
+          ],
+          "correct": 0,
+          "explanation": "Se observó una clara asociación de dosis-respuesta: las personas con más hábitos saludables tenían puntuaciones significativamente más altas en su perspectiva de futuro."
+        }
+      ],
+      "scientific_score": 82,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 24,
+        "methodology": 20,
+        "analysis": 16,
+        "sample_or_sources": 15,
+        "transparency": 7
+      },
+      "study_design": "Estudio transversal",
+      "scientific_reason": "El estudio aborda con solidez la relación entre hábitos de vida (incluyendo actividad física y sueño) y la perspectiva de futuro laboral (psicología deportiva/salud ocupacional). Cuenta con una muestra masiva de casi 15.000 trabajadores y análisis estadísticos multivariantes avanzados. Su principal limitación es el diseño transversal, que impide establecer causalidad directa.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43206833",
+      "authors": "",
+      "paper_title": "Associations between the number of healthy lifestyle habits and focus on opportunities among Japanese workers: a cross-sectional study.",
+      "journal": "BMC public health",
+      "year": "2026",
+      "doi": "10.1186/s12889-026-29434-2",
+      "pmid": "43206833",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206833/",
+      "source": "PubMed",
+      "published_at": "2026-12-18",
+      "evidence_window_years": 5
+    },
+    {
+      "category": "Salud",
       "icon": "❤️",
       "type": "Investigación",
       "title": "Inteligencia artificial y tecnología para medir la presión arterial con mayor precisión",
