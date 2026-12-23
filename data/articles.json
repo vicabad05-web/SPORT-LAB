@@ -2,6 +2,101 @@
   "articles": [
     {
       "category": "Salud",
+      "icon": "🫁",
+      "type": "Investigación",
+      "title": "Moverse para respirar mejor: el poder del ejercicio en la EPOC",
+      "teaser": "¿Sabías que la actividad física es una medicina clave para personas con enfermedades pulmonares?",
+      "question": "¿Crees que una persona con problemas respiratorios crónicos debe evitar hacer ejercicio físico?",
+      "study": "Los científicos investigaron los niveles de actividad física y la capacidad de ejercicio en personas con EPOC (enfermedad pulmonar obstructiva crónica), analizando cómo les afecta el sedentarismo y qué beneficios aportan los programas de ejercicio y la rehabilitación pulmonar.",
+      "method": "Los autores realizaron una revisión de la literatura científica para resumir los niveles de actividad y capacidad de ejercicio en pacientes con EPOC, examinar los factores de riesgo asociados, y describir los efectos de diversas intervenciones como la rehabilitación pulmonar y el entrenamiento.",
+      "results": "El estudio encontró que los niveles de actividad física y la capacidad de ejercicio son generalmente bajos en personas con EPOC, y que ambos factores actúan como predictores independientes de enfermedad y mortalidad. Además, se constata que las intervenciones basadas en la actividad física y el ejercicio son beneficiosas y están recomendadas por las guías clínicas.",
+      "explained": "La EPOC es una enfermedad que afecta a los pulmones y dificulta la respiración. Cuando una persona se siente ahogada, tiende a moverse menos. Este sedentarismo debilita los músculos y empeora aún más su capacidad física. Sin embargo, el entrenamiento y la rehabilitación pulmonar ayudan a romper este círculo vicioso, mejorando la salud general y la calidad de vida de los pacientes.",
+      "limits": "Al tratarse de un artículo de revisión basado en la literatura existente, los autores señalan la necesidad de revisar los métodos de evaluación y asegurar la calidad en los programas de rehabilitación, sin profundizar en los datos individuales de cada estudio analizado.",
+      "takeaway": "La actividad física y el ejercicio son herramientas fundamentales y recomendadas para mejorar la salud y reducir riesgos en personas con EPOC.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Cómo suelen ser los niveles de actividad física en personas con EPOC según el estudio?",
+          "options": [
+            "Muy altos",
+            "Bajos",
+            "Variables pero generalmente normales",
+            "Inexistentes"
+          ],
+          "correct": 1,
+          "explanation": "El estudio indica que los niveles de actividad física y la capacidad de ejercicio son bajos en sujetos con EPOC."
+        },
+        {
+          "question": "¿Qué relación existe entre la baja capacidad de ejercicio y la mortalidad en la EPOC?",
+          "options": [
+            "No tienen ninguna relación",
+            "Es un predictor independiente de mortalidad",
+            "La mortalidad causa la baja capacidad",
+            "Es una relación casual sin importancia"
+          ],
+          "correct": 1,
+          "explanation": "El resumen señala que tanto el bajo nivel de actividad como la disminución de la capacidad de ejercicio son predictores independientes de morbilidad y mortalidad."
+        },
+        {
+          "question": "Según el estudio, ¿qué efecto tienen las intervenciones de ejercicio en pacientes con EPOC?",
+          "options": [
+            "Son perjudiciales",
+            "No tienen ningún efecto",
+            "Son beneficiosas y recomendadas",
+            "Solo sirven para deportistas jóvenes"
+          ],
+          "correct": 2,
+          "explanation": "Se destaca que las intervenciones de actividad física y ejercicio son beneficiosas y están recomendadas en las guías."
+        },
+        {
+          "question": "¿Qué concepto se analiza junto con el entrenamiento y la actividad física?",
+          "options": [
+            "Rehabilitación pulmonar",
+            "Dietas hipercalóricas exclusivas",
+            "Cirugía cardíaca",
+            "Entrenamiento en gravedad cero"
+          ],
+          "correct": 0,
+          "explanation": "El estudio aborda la actividad física, el ejercicio y la rehabilitación pulmonar (PR)."
+        },
+        {
+          "question": "¿Cuál es la idea principal que nos transmite esta investigación?",
+          "options": [
+            "Que los enfermos no deben moverse",
+            "Que el sedentarismo no importa",
+            "Que moverse y hacer ejercicio supervisado ayuda a mejorar la salud en la EPOC",
+            "Que la medicina sustituye por completo al movimiento"
+          ],
+          "correct": 2,
+          "explanation": "El estudio resalta la importancia de la actividad física y los programas de ejercicio para combatir los efectos negativos de la EPOC."
+        }
+      ],
+      "scientific_score": 85,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 28,
+        "methodology": 20,
+        "analysis": 17,
+        "sample_or_sources": 12,
+        "transparency": 8
+      },
+      "study_design": "Revisión narrativa / sistemática",
+      "scientific_reason": "El estudio posee una gran relevancia para las ciencias del deporte y la salud al abordar la actividad física y la rehabilitación en la EPOC. Al ser una revisión, su metodología y análisis resumen de forma adecuada el conocimiento actual sobre el tema, aunque al basarse en un resumen corto algunas limitaciones específicas no se detallan con total profundidad.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43230293",
+      "authors": "",
+      "paper_title": "Physical activity, exercise training and rehabilitation in subjects with chronic obstructive pulmonary disease.",
+      "journal": "Upsala journal of medical sciences",
+      "year": "2026",
+      "doi": "10.48101/ujms.v131.14734",
+      "pmid": "43230293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230293/",
+      "source": "PubMed",
+      "published_at": "2026-12-23",
+      "evidence_window_years": 5
+    },
+    {
+      "category": "Salud",
       "icon": "🧠",
       "type": "Investigación",
       "title": "¿Tus hábitos diarios determinan cómo ves tu futuro?",
