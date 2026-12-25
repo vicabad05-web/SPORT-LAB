@@ -1,6 +1,101 @@
 {
   "articles": [
     {
+      "category": "Nutrición",
+      "icon": "🌿",
+      "type": "Investigación",
+      "title": "¿Puede una planta ancestral mejorar tu rendimiento deportivo? Esto dice la ciencia",
+      "teaser": "Un nuevo metaanálisis investiga si tomar ashwagandha realmente ayuda a mejorar la fuerza y la resistencia aeróbica en deportistas.",
+      "question": "¿Crees que tomar un suplemento de origen vegetal puede hacer que corras más o levantes más peso?",
+      "study": "Los científicos investigaron los efectos de la suplementación con *Withania somnifera* (conocida popularmente como ashwagandha) sobre el rendimiento físico en humanos sanos.",
+      "method": "Para averiguarlo, realizaron una revisión sistemática y un metaanálisis de tres niveles. Buscaron en seis bases de datos electrónicas estudios previos que fueran ensayos controlados aleatorizados (el estándar de oro en ciencia). Analizaron 17 estudios diferentes que sumaban un total de 860 participantes y 99 tamaños de efecto.",
+      "results": "El análisis global mostró una mejora estadísticamente significativa en el rendimiento general del ejercicio (Hedges' g = 0.58). Al mirar aspectos concretos, se observaron mejoras significativas en la resistencia aeróbica y en la fuerza. Sin embargo, los efectos sobre la resistencia muscular y la potencia no fueron estadísticamente significativos. Además, ni la dosis del suplemento ni la duración del tiempo que se tomó modificaron significativamente los resultados.",
+      "explained": "En ciencias del deporte, un metaanálisis sirve para juntar los resultados de muchos estudios y ver una tendencia global. La ashwagandha es una planta adaptógena. Aunque los datos muestran mejoras en resistencia y fuerza, los científicos recuerdan que había mucha variabilidad entre los estudios (heterogeneidad) y que el intervalo de predicción cruzaba el cero, lo que significa que no todas las personas obtienen el mismo beneficio ni mucho menos.",
+      "limits": "Los autores señalaron limitaciones importantes: la certeza general de la evidencia se calificó como 'baja', hubo una gran heterogeneidad entre los ensayos analizados y las diferencias en los contextos de los estudios reducen la confianza en que estos beneficios ocurran siempre de la misma manera.",
+      "takeaway": "La suplementación con ashwagandha se asocia en algunos estudios con mejoras en la fuerza y la resistencia aeróbica, pero la evidencia actual es de baja certeza y se necesitan más investigaciones de alta calidad para saber quién puede beneficiarse realmente y cómo usarla.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué tipo de estudio se realizó para investigar la ashwagandha?",
+          "options": [
+            "Un estudio cualitativo con entrevistas",
+            "Una revisión sistemática y un metaanálisis",
+            "Un experimento bioquímico en probeta",
+            "Un análisis transversal sin grupo de control"
+          ],
+          "correct": 1,
+          "explanation": "El estudio es una revisión sistemática y un metaanálisis de tres niveles que agrupa los datos de 17 ensayos controlados aleatorizados."
+        },
+        {
+          "question": "¿En qué dos áreas se observaron mejoras estadísticamente significativas?",
+          "options": [
+            "Flexibilidad y agilidad",
+            "Resistencia aeróbica y fuerza",
+            "Velocidad punta y coordinación",
+            "Potencia y resistencia muscular"
+          ],
+          "correct": 1,
+          "explanation": "El resumen indica que se observaron mejoras significativas específicamente en la resistencia aeróbica y en la fuerza."
+        },
+        {
+          "question": "¿Cómo calificaron los científicos la certeza general de la evidencia?",
+          "options": [
+            "Como alta y muy sólida",
+            "Como perfecta",
+            "Como baja",
+            "Como inexistente"
+          ],
+          "correct": 2,
+          "explanation": "Los autores evaluaron la certeza de la evidencia utilizando el sistema GRADE y la calificaron como baja debido a la heterogeneidad."
+        },
+        {
+          "question": "¿Qué ocurrió con la dosis y la duración del suplemento según el análisis?",
+          "options": [
+            "Eran los únicos factores que importaban",
+            "Fueron moderadores significativos",
+            "Ninguna de las dos fue un moderador significativo",
+            "Demostraron que cuanto más tiempo, mejor"
+          ],
+          "correct": 2,
+          "explanation": "El texto señala explícitamente que ni la dosis de suplementación ni la duración de la intervención fueron moderadores significativos."
+        },
+        {
+          "question": "¿Qué es la ashwagandha según el contexto del estudio?",
+          "options": [
+            "Un tipo de entrenamiento de fuerza",
+            "Una planta (*Withania somnifera*) utilizada como suplemento",
+            "Una hormona generada por el músculo",
+            "Una prueba médica de resistencia aeróbica"
+          ],
+          "correct": 1,
+          "explanation": "La ashwagandha es la planta *Withania somnifera*, cuyos efectos como suplemento nutricional fueron evaluados en la investigación."
+        }
+      ],
+      "scientific_score": 82,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 25,
+        "methodology": 21,
+        "analysis": 16,
+        "sample_or_sources": 12,
+        "transparency": 8
+      },
+      "study_design": "Revisión sistemática y metaanálisis de tres niveles",
+      "scientific_reason": "El estudio aborda la suplementación con ashwagandha y su impacto en el rendimiento deportivo mediante un riguroso metaanálisis de tres niveles. Su diseño metodológico es excelente al incluir 17 ensayos controlados aleatorizados y 860 participantes, evaluando la certeza de la evidencia con GRADE y reconociendo abiertamente la alta heterogeneidad y la baja certeza global de los hallazgos.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43241276",
+      "authors": "",
+      "paper_title": "Ashwagandha supplementation and exercise performance: a three-level meta-analysis.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "year": "2026",
+      "doi": "10.1080/15502783.2026.2756711",
+      "pmid": "43241276",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241276/",
+      "source": "PubMed",
+      "published_at": "2026-12-25",
+      "evidence_window_years": 5
+    },
+    {
       "category": "Salud",
       "icon": "🫁",
       "type": "Investigación",
