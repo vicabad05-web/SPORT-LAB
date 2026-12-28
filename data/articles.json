@@ -1,6 +1,101 @@
 {
   "articles": [
     {
+      "category": "Salud",
+      "icon": "💪",
+      "type": "Investigación",
+      "title": "¿Puede el ejercicio en el trabajo reducir los dolores musculares?",
+      "teaser": "Una investigación analiza cómo combinar entrenamiento de fuerza y pausas activas ayuda a los trabajadores a combatir las molestias en el cuerpo.",
+      "question": "¿Alguna vez te has dolido la espalda o el cuello después de estar mucho tiempo sentado o en la misma postura?",
+      "study": "Los científicos investigaron los efectos de diferentes programas de estilo de vida en el trabajo sobre los trastornos musculoesqueléticos relacionados con la actividad laboral en trabajadores de la industria.",
+      "method": "Participaron 266 empleados de una empresa de fabricación. Se dividieron en tres grupos: uno que hizo un programa multicomponente (entrenamiento de fuerza más pausas activas y educación en salud), otro que solo hizo pausas activas y educación, y un tercer grupo que recibió únicamente educación en salud. Se midió la presencia y la intensidad del dolor en distintas zonas del cuerpo al inicio y después de 7 meses utilizando un cuestionario estandarizado (Nordic Musculoskeletal Questionnaire).",
+      "results": "Al inicio del estudio, los síntomas de dolor más comunes se localizaban en el cuello, los hombros, las caderas/muslos, las rodillas y los tobillos/pies. Tras los 7 meses, los participantes de todos los grupos redujeron los síntomas en varias regiones corporales. El programa multicomponente mostró mejoras adicionales en los codos y las caderas/muslos. Sin embargo, la aparición de nuevos casos de trastornos musculoesqueléticos fue similar en todos los grupos al finalizar el seguimiento.",
+      "explained": "Los trastornos musculoesqueléticos son molestias o lesiones en los músculos, tendones, articulaciones o nervios que a menudo se relacionan con posturas mantenidas o movimientos repetitivos. Este estudio muestra que introducir movimiento y ejercicio físico en el entorno laboral, como el entrenamiento de fuerza y las pausas activas, ayuda a disminuir las molestias que ya se sufren en diferentes zonas del cuerpo en comparación con recibir solo charlas de educación en salud.",
+      "limits": "El estudio fue no aleatorizado (los participantes no fueron asignados totalmente al azar) y se basó en un cuestionario respondido por los propios trabajadores, lo que puede influir en cómo valoran su dolor. Además, la aparición de nuevos casos de molestias fue similar entre los grupos.",
+      "takeaway": "Realizar ejercicio físico, entrenamiento de fuerza y pausas activas en el entorno laboral ayuda a reducir los síntomas de dolor muscular y articular que ya se padecen.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Cuántos empleados participaron aproximadamente en este estudio?",
+          "options": [
+            "50 empleados",
+            "150 empleados",
+            "266 empleados",
+            "500 empleados"
+          ],
+          "correct": 2,
+          "explanation": "El texto indica que un total de 266 empleados de una empresa de fabricación participaron en la investigación."
+        },
+        {
+          "question": "¿Qué duración tuvo el seguimiento del estudio?",
+          "options": [
+            "7 meses",
+            "1 mes",
+            "2 años",
+            "2 semanas"
+          ],
+          "correct": 0,
+          "explanation": "La intervención y el seguimiento de los efectos se evaluaron después de 7 meses."
+        },
+        {
+          "question": "¿Cuáles eran las zonas del cuerpo donde los síntomas de dolor eran más comunes al inicio?",
+          "options": [
+            "Solo las manos y los dedos",
+            "El cuello, hombros, caderas/muslos, rodillas y tobillos/pies",
+            "Exclusivamente la zona lumbar",
+            "La cabeza y los ojos"
+          ],
+          "correct": 1,
+          "explanation": "Al inicio, los síntomas se localizaban más frecuentemente en cuello, hombros, caderas/muslos, rodillas y tobillos/pies."
+        },
+        {
+          "question": "¿Qué incluyó el programa multicomponente además de educación en salud y pausas activas?",
+          "options": [
+            "Una dieta estricta de proteínas",
+            "Entrenamiento de fuerza",
+            "Clases de natación",
+            "Suplementos vitamínicos"
+          ],
+          "correct": 1,
+          "explanation": "El programa multicomponente combinaba entrenamiento de fuerza, pausas activas y educación en salud."
+        },
+        {
+          "question": "¿Qué instrumento se utilizó para evaluar la presencia y la intensidad del dolor?",
+          "options": [
+            "Una máquina de resonancia magnética",
+            "Un test de velocidad de carrera",
+            "El cuestionario estandarizado Nordic Musculoskeletal Questionnaire",
+            "Un medidor de fuerza de agarre manual"
+          ],
+          "correct": 2,
+          "explanation": "El estudio evaluó los trastornos utilizando el cuestionario estandarizado Nordic Musculoskeletal Questionnaire."
+        }
+      ],
+      "scientific_score": 78,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 24,
+        "methodology": 18,
+        "analysis": 15,
+        "sample_or_sources": 13,
+        "transparency": 8
+      },
+      "study_design": "Ensayo controlado no aleatorizado de grupos paralelos",
+      "scientific_reason": "El estudio es altamente relevante para la salud laboral y la actividad física al evaluar programas de ejercicio y pausas activas en trabajadores. Presenta un diseño de intervención controlado con una muestra adecuada de 266 empleados y un seguimiento longitudinal de 7 meses. Aunque es un ensayo no aleatorizado (lo que limita un poco el control de sesgos), los análisis de los cuestionarios estandarizados aportan información fiable sobre los trastornos musculoesqueléticos.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43244942",
+      "authors": "",
+      "paper_title": "Comparing the Impact of Workplace Lifestyle Interventions: A 7-month Study on Musculoskeletal Disorders.",
+      "journal": "Journal of occupational and environmental medicine",
+      "year": "2027",
+      "doi": "10.1097/JOM.0000000000003802",
+      "pmid": "43244942",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244942/",
+      "source": "PubMed",
+      "published_at": "2026-12-28",
+      "evidence_window_years": 5
+    },
+    {
       "category": "Nutrición",
       "icon": "🌿",
       "type": "Investigación",
