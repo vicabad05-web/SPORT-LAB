@@ -1,6 +1,101 @@
 {
   "articles": [
     {
+      "category": "Psicología deportiva",
+      "icon": "🧠",
+      "type": "Investigación",
+      "title": "Miedo al movimiento: ¿Cómo predice la inteligencia artificial la recuperación tras una cirugía?",
+      "teaser": "¿Sabías que el miedo a moverse después de una operación se puede anticipar usando la tecnología? Un estudio analiza cómo prevenirlo en personas mayores.",
+      "question": "¿Alguna vez has sentido miedo de moverte o hacer ejercicio después de hacerte una lesión o daño físico?",
+      "study": "Los científicos investigaron cómo desarrollar y validar modelos basados en inteligencia artificial (aprendizaje automático) para predecir la kinesiofobia (miedo al movimiento) en el tercer día después de una cirugía de cadera en pacientes mayores.",
+      "method": "Para ello, analizaron datos de 1.203 pacientes sometidos a cirugía de cadera. Dividieron los datos en dos grupos: uno para entrenar cuatro modelos matemáticos diferentes de inteligencia artificial y otro grupo para comprobar si funcionaban correctamente. Recogieron datos clínicos y psicológicos (como dolor, depresión o confianza en uno mismo) antes del tercer día.",
+      "results": "Los resultados mostraron que el 29,8% de los pacientes presentaron kinesiofobia. Se identificaron seis factores clave para predecir este miedo: la edad, el sexo, quién era su cuidador principal, el nivel de dolor, la puntuación de depresión y la puntuación de autoeficacia (confianza en sus propias capacidades). Los cuatro modelos informáticos lograron predecir con gran acierto qué pacientes sufrirían este miedo al movimiento.",
+      "explained": "La kinesiofobia es un concepto clave en la psicología y la fisioterapia. Cuando una persona mayor se opera de la cadera, el dolor y el miedo a empeorar pueden hacer que evite moverse. Sin embargo, el movimiento es fundamental para recuperarse. Este estudio demuestra que utilizando algoritmos informáticos y datos sencillos (como el dolor y el estado de ánimo), los profesionales pueden saber de antemano quién tendrá más miedo y ayudarles antes de que aparezca.",
+      "limits": "Entre las limitaciones, los autores señalan que se trata de un estudio de un solo centro y que los modelos necesitan ser probados en otros hospitales y mediante estudios prospectivos antes de aplicarse de forma rutinaria en la clínica.",
+      "takeaway": "La tecnología y la psicología pueden unirse para predecir el miedo al movimiento tras una operación, ayudando a mejorar la rehabilitación de los pacientes.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué significa el término kinesiofobia?",
+          "options": [
+            "Miedo a las alturas",
+            "Miedo al movimiento",
+            "Miedo a las operaciones quirúrgicas",
+            "Miedo a los hospitales"
+          ],
+          "correct": 1,
+          "explanation": "La kinesiofobia se define específicamente como el miedo excesivo e irracional al movimiento o a la actividad física, a menudo debido al miedo a lesionarse o sufrir dolor."
+        },
+        {
+          "question": "¿En qué momento se evaluó la kinesiofobia en los pacientes tras la cirugía?",
+          "options": [
+            "El primer día",
+            "El tercer día postoperatorio",
+            "A las dos semanas",
+            "Al mes de la operación"
+          ],
+          "correct": 1,
+          "explanation": "El estudio evaluó la kinesiofobia concretamente en el tercer día posterior a la cirugía (POD3)."
+        },
+        {
+          "question": "¿Cuántos factores clave fueron seleccionados para predecir este miedo?",
+          "options": [
+            "Dos factores",
+            "Cuatro factores",
+            "Seis factores",
+            "Diez factores"
+          ],
+          "correct": 2,
+          "explanation": "Se retuvieron seis predictores: edad, sexo, cuidador principal, nivel de dolor, puntuación de depresión y puntuación de autoeficacia."
+        },
+        {
+          "question": "¿Qué porcentaje aproximado de pacientes presentó kinesiofobia en este estudio?",
+          "options": [
+            "Un 10,5%",
+            "Un 29,8%",
+            "Un 50,0%",
+            "Un 84,2%"
+          ],
+          "correct": 1,
+          "explanation": "El estudio identificó kinesiofobia en 359 pacientes, lo que representa un 29,8% del total."
+        },
+        {
+          "question": "Según las limitaciones del estudio, ¿qué se necesita hacer antes de usar estos modelos de forma rutinaria?",
+          "options": [
+            "Comprobarlos con animales",
+            "Validación externa independiente y evaluación prospectiva",
+            "Cambiar el nombre de los algoritmos",
+            "Eliminar las variables psicológicas"
+          ],
+          "correct": 1,
+          "explanation": "Los autores indican que se requiere una validación externa independiente y una evaluación prospectiva antes de implementarlos rutinariamente en la clínica."
+        }
+      ],
+      "scientific_score": 85,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 25,
+        "methodology": 22,
+        "analysis": 18,
+        "sample_or_sources": 12,
+        "transparency": 8
+      },
+      "study_design": "Estudio observacional retrospectivo de cohortes",
+      "scientific_reason": "El estudio aborda la kinesiofobia (miedo al movimiento) postoperatoria mediante inteligencia artificial y variables psicológicas y clínicas, conectando directamente con la psicología deportiva y la rehabilitación física en la salud. Presenta una metodología clara con validación interna y una muestra amplia, reconociendo además sus limitaciones.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43255606",
+      "authors": "",
+      "paper_title": "Development of machine learning-based prediction models for early postoperative kinesiophobia in older patients after hip fracture surgery.",
+      "journal": "Frontiers in public health",
+      "year": "2026",
+      "doi": "10.3389/fpubh.2026.1875441",
+      "pmid": "43255606",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255606/",
+      "source": "PubMed",
+      "published_at": "2026-12-30",
+      "evidence_window_years": 5
+    },
+    {
       "category": "Salud",
       "icon": "💪",
       "type": "Investigación",
