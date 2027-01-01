@@ -1,6 +1,101 @@
 {
   "articles": [
     {
+      "category": "Salud",
+      "icon": "🏋️",
+      "type": "Investigación",
+      "title": "¿Puede el entrenamiento de fuerza aliviar el dolor de espalda?",
+      "teaser": "Una nueva investigación analiza si levantar peso ayuda a reducir el molesto dolor lumbar.",
+      "question": "¿Alguna vez te ha dolido la espalda después de pasar muchas horas sentado o cargando la mochila?",
+      "study": "Los científicos investigaron cuál es la efectividad real del entrenamiento de fuerza (resistencia) para tratar el dolor lumbar y mejorar la discapacidad asociada, comparándolo con no hacer nada, con cuidados habituales o con otras intervenciones.",
+      "method": "Realizaron una revisión sistemática buscando en cinco bases de datos científicas hasta abril de 2026. Analizaron ensayos clínicos aleatorizados que evaluaran el efecto del entrenamiento de fuerza sobre la intensidad del dolor y la discapacidad. Además, analizaron la calidad de los informes usando plantillas específicas (CERT) y evaluaron el riesgo de sesgo y la certeza de la evidencia con herramientas internacionales (Cochrane RoB 2 y GRADE).",
+      "results": "Comparado con no hacer nada o con los cuidados habituales, el estudio sugiere que el entrenamiento de fuerza puede tener un efecto de mediano a grande en la reducción del dolor y un efecto grande en la reducción de la discapacidad a los 3 meses. Sin embargo, al comparar con otras intervenciones activas o pasivas, la evidencia científica actual sigue siendo muy incierta. Además, la calidad de cómo se informaron los detalles de los entrenamientos fue considerada 'buena' solo en el 25% de los casos.",
+      "explained": "Imagina que los músculos que rodean tu columna vertebral son como los cables tensores de una tienda de campaña. Cuando esos músculos están débiles o no se mueven adecuadamente, la espalda sufre más. El entrenamiento de fuerza consiste en hacer ejercicios donde tus músculos se contraen en contra de una resistencia (como bandas elásticas, máquinas o tu propio peso corporal). Según los datos analizados, mover y fortalecer esos músculos podría ayudar a disminuir el dolor lumbar y las limitaciones físicas a los tres meses en comparación con no hacer ejercicio. No obstante, los científicos avisan de que hay que tomar estos datos con cautela debido a limitaciones en los estudios previos.",
+      "limits": "La evidencia encontrada fue catalogada de muy baja certeza, lo que limita la confianza en los resultados definitivos. Además, muchos estudios explicaban mal los detalles clave de los entrenamientos utilizados, lo que dificulta que los médicos y fisioterapeutas puedan repetir exactamente el mismo método.",
+      "takeaway": "El entrenamiento de fuerza podría ayudar a reducir el dolor lumbar y la discapacidad a los tres meses si se compara con no hacer ejercicio, aunque se necesitan más investigaciones con mejor calidad para asegurarlo por completo.",
+      "read_minutes": 5,
+      "quiz": [
+        {
+          "question": "¿Qué tipo de intervención se evaluó principalmente en este estudio?",
+          "options": [
+            "Dieta vegetariana",
+            "Entrenamiento de fuerza",
+            "Cirugía lumbar",
+            "Consumo de fármacos analgésicos"
+          ],
+          "correct": 1,
+          "explanation": "El estudio analiza la efectividad del entrenamiento de fuerza (resistencia) para tratar el dolor lumbar."
+        },
+        {
+          "question": "¿Qué efectos se observaron a los 3 meses al comparar el entrenamiento de fuerza con no hacer intervención?",
+          "options": [
+            "Aumento grave del dolor",
+            "Ningún cambio en absoluto",
+            "Un posible efecto de mediano a grande en la reducción del dolor y grande en la discapacidad",
+            "Curación instantánea del 100% de los pacientes en un día"
+          ],
+          "correct": 2,
+          "explanation": "Los datos sugieren un efecto de mediano a grande sobre el dolor y grande sobre la discapacidad a los 3 meses frente a no hacer nada."
+        },
+        {
+          "question": "¿Cómo calificaron los autores la certeza general de la evidencia encontrada?",
+          "options": [
+            "Muy baja certeza",
+            "Certeza absoluta",
+            "Evidencia perfecta",
+            "Inexistente"
+          ],
+          "correct": 0,
+          "explanation": "Los autores señalaron que la evidencia era de muy baja certeza, lo que limita la confianza en los hallazgos."
+        },
+        {
+          "question": "¿Qué problema metodológico se encontró al revisar cómo se explicaban los entrenamientos en los estudios?",
+          "options": [
+            "Que duraban demasiado tiempo",
+            "Que solo participaban deportistas de élite",
+            "Que la calidad de los informes sobre los componentes del entrenamiento fue deficiente o moderada en la mayoría",
+            "Que usaban demasiadas pesas rusas"
+          ],
+          "correct": 2,
+          "explanation": "La completitud del informe CERT fue buena solo en el 25%, moderada en el 42% y pobre en el 33% de las intervenciones."
+        },
+        {
+          "question": "Según el texto, ¿qué limitación principal impide asegurar totalmente los resultados?",
+          "options": [
+            "La falta de ordenadores",
+            "La baja certeza de la evidencia y la mala calidad al reportar los datos de los entrenamientos",
+            "Que los participantes no querían entrenar",
+            "Que la investigación se hizo en el espacio"
+          ],
+          "correct": 1,
+          "explanation": "La evidencia de muy baja certeza y la inadecuada descripción de los componentes clave limitaron la traducción clínica."
+        }
+      ],
+      "scientific_score": 82,
+      "scientific_threshold": 70,
+      "scientific_score_breakdown": {
+        "relevance": 25,
+        "methodology": 22,
+        "analysis": 15,
+        "sample_or_sources": 12,
+        "transparency": 8
+      },
+      "study_design": "Revisión sistemática con metaanálisis de ensayos clínicos aleatorizados",
+      "scientific_reason": "El estudio analiza un tema muy relevante para la salud y la actividad física (dolor lumbar y entrenamiento de fuerza) utilizando un diseño metodológico riguroso (revisión sistemática con metaanálisis). Emplea herramientas reconocidas como Cochrane RoB 2, CERT y GRADE para evaluar el riesgo de sesgo, la calidad de los informes y la certeza de la evidencia, aunque señala limitaciones en la calidad de los datos analizados.",
+      "ai_model": "gemini-3.5-flash-lite",
+      "id": "43263954",
+      "authors": "",
+      "paper_title": "How Effective Is Resistance Training as a Treatment for Low Back Pain? A Systematic Review With Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "The Journal of orthopaedic and sports physical therapy",
+      "year": "2027",
+      "doi": "10.2519/jospt.2026.14184",
+      "pmid": "43263954",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263954/",
+      "source": "PubMed",
+      "published_at": "2027-01-01",
+      "evidence_window_years": 5
+    },
+    {
       "category": "Psicología deportiva",
       "icon": "🧠",
       "type": "Investigación",
